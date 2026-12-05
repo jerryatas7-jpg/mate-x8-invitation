@@ -6,10 +6,10 @@
 <title>HUAWEI Mate X8 尊享盛典 · 邀请函</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;overflow:hidden;background:#1c0b2e}
+html,body{height:100%;overflow:hidden;background:#1c0b2e;user-select:none;-webkit-user-select:none}
 body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#f3e9d2}
 #deck{position:relative;height:100%;height:100dvh}
-.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:52px 26px 84px;opacity:0;visibility:hidden;transform:translateY(36px);transition:opacity .55s ease,transform .55s ease,visibility 0s linear .55s;overflow:hidden;
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:44px 26px 68px;opacity:0;visibility:hidden;transform:translateY(36px);transition:opacity .55s ease,transform .55s ease,visibility 0s linear .55s;overflow:hidden;
 background:radial-gradient(120% 90% at 50% 0%,#5b2a6e 0%,#3a1749 45%,#220a33 100%)}
 .screen::before{content:"";position:absolute;inset:0;pointer-events:none;
 background-image:radial-gradient(rgba(212,175,55,.22) 1px,transparent 1.6px);background-size:26px 26px;opacity:.35;
@@ -67,6 +67,21 @@ background:linear-gradient(180deg,#f6e27a,#d4af37);color:#3a2405;font-size:16px;
 .pageno{position:fixed;left:16px;bottom:24px;z-index:20;font-size:12px;letter-spacing:.2em;color:rgba(216,191,127,.75);font-variant-numeric:tabular-nums}
 .foot{margin-top:26px;font-size:12px;letter-spacing:.24em;color:rgba(216,191,127,.8)}
 .rsvp-done{background:linear-gradient(180deg,#7fc97f,#4caf6d);color:#fff}
+@media (max-height:760px){
+  .screen{padding:32px 22px 56px}
+  .phone{width:min(72vw,320px)}
+  h1{font-size:36px}
+  h2{font-size:25px}
+  .offers{gap:8px;margin-top:12px}
+  .offer{padding:8px}
+  .offer b{font-size:17px}
+  .tl{padding:8px 2px}
+  .body{font-size:14.5px;line-height:1.9}
+}
+@media (max-height:660px){
+  .phone{width:min(60vw,260px)}
+  .divider{margin:12px auto}
+}
 </style>
 </head>
 <body>
@@ -184,7 +199,7 @@ background:linear-gradient(180deg,#f6e27a,#d4af37);color:#3a2405;font-size:16px;
     cur=n;
     screens[cur].classList.add('active');
     paint();
-    setTimeout(function(){ lock=false; },600);
+    setTimeout(function(){ lock=false; },800);
   }
   var ty=0;
   document.addEventListener('touchstart',function(e){ ty=e.touches[0].clientY; },{passive:true});
